@@ -1,4 +1,4 @@
-Sections: [Stylus](#stylus) | [Freestyler](#freestyler) | [automatic](#automatic-installation) | [manual ](#manual-installation) installation - [Firefox](#firefox))
+Sections: [Stylus](#stylus) | [Freestyler](#freestyler) | [automatic](#automatic-installation) | [manual ](#manual-installation) installation
 
 # Stylus
 
