@@ -49,6 +49,7 @@ Manual installation varies between browsers and instructions below are Stylus or
 <!-- * Enter `https://userstyles.org/styles/160316/gitter-inspired-dark`. -->
  * Or, use the <kbd>Write New Style</kbd> button to open a new window:
  * Name the Style, `Travis CI Inspired Dark Extended` or whatever you desire.
- * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the [CSS](https://raw.githubusercontent.com/style-it-themes/travis-ci-inspired-dark-extended/master/travis-ci-inspired-dark-extended.css), then click the <kbd>Import</kbd> button in Stylus (<kbd>Ctrl</kbd>+<kbd>V</kbd>) into the empty editor popup and finally click, <kbd>Overwrite style</kbd>.
- * Check for Errors, Preview or Save.
+ 1. Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) this [CSS](https://raw.githubusercontent.com/style-it-themes/travis-ci-inspired-dark-extended/master/travis-ci-inspired-dark-extended.css)
+ 1. then click the <kbd>Import</kbd> button in Stylus (<kbd>Ctrl</kbd>+<kbd>V</kbd>) into the empty editor popup.
+ 1. and finally click, <kbd>Overwrite style</kbd>.
  * Finally, open any Travis CI page and enjoy! Your retinas love you.
