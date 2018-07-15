@@ -1,4 +1,4 @@
-Sections: [Stylus](#stylus) | [Freestyler](#freestyler) | [automatic](#automatic-installation) | [manual ](#manual-installation) installation
+Sections: [Stylus](#stylus) | [automatic](#automatic-installation) | [manual ](#manual-installation) installation
 
 # Stylus
 
@@ -12,16 +12,6 @@ At this time it is only available for Chrome:
 * [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
 
 Since it is a fork, it interacts with userstyles.org in same manner as before.
-
-# Freestyler
-
-For this method of applying the **Travis CI Inspired Dark Extended** style, you will first need the Freestyler browser extension/addon. It is available for:
-
-* [Firefox](https://freestyler.ws/download.php?browser=firefox)
-* [Opera](https://addons.opera.com/en/extensions/details/freestyler/)
-* [Safari](https://freestyler.ws/download.php?browser=safari)
-
-The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the <kbd>S</kbd> button and searching for `Travis CI Inspired Dark Extended`. Manual installation is also possible, as described below.
 
 # Automatic installation.
 
